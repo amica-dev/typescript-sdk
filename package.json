@@ -1,6 +1,6 @@
 {
   "name": "@amica/typescript-sdk",
-  "version": "3.3.7",
+  "version": "3.3.8",
   "description": "OpenAPI client for @amica/typescript-sdk",
   "author": "OpenAPI-Generator",
   "repository": {
